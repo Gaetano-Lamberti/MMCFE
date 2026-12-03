@@ -12,3 +12,4 @@ desktop.ini
 *.npz
 *.npy
 Scripts/ch05_Partial_Differential_Equations/ex*.json
+Scripts/ch08_Statistics_for_Quality_Control/Ex8_1_weights.txt
