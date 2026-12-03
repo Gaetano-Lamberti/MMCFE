@@ -6,7 +6,6 @@ Companion repository of the textbook
 
 Every script printed or discussed in the book is here, in **Python** and in **MATLAB**.
 The two versions of each script have the same structure and give the same results.
-The only exceptions are `PDE_CaseA_CylindricalTransient.m` and `PDE_Example_CanSterilization_solvepde.m` (Chapter 5), which exist in MATLAB only.
 
 ## Contents
 
@@ -22,6 +21,7 @@ The repository has two folders:
 | `Scripts/ch05_Partial_Differential_Equations` | 5 – Partial Differential Equations | Cases A–C; can sterilization; slab drying; laminar tubular reactor |
 | `Scripts/ch06_Parameter_Estimation` | 6 – Parameter Estimation | Thermistor, thin-layer drying, Herschel–Bulkley; batch-reactor labs (data generation, fitting, Arrhenius, confidence intervals) |
 | `Scripts/ch07_Constrained_Optimization` | 7 – Constrained Optimization | Tableau simplex method; bakery product mix, least-cost burger, thermal process design |
+| `Scripts/ch08_Statistics_for_Quality_Control` | 8 – Statistics for Quality Control | Net weight of biscuit packs (tests, capability, OC curves); ovens (ANOVA, ANCOVA); HTST control chart |
 
 Further chapters will be added as the book is completed.
 The problems solved in the case histories are stated in Chapter 2 (the guiding example: catalytic
