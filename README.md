@@ -12,6 +12,7 @@ The two versions of each script have the same structure and give the same result
 The repository has two folders:
 
 - `Lectures/` – slides of the course lessons (PDF). Lesson *n* corresponds to Chapter *n* of the book.
+  `Lectures/media/` holds the videos shown in the lessons: `L10_rotatability_animation.mp4` (95 s, silent, English captions) compares rotatable and face-centered central composite designs through the scaled prediction variance.
 - `Scripts/` – the scripts, one subfolder per chapter:
 
 | Folder | Book chapter | Scripts |
