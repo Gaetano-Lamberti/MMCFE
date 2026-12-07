@@ -22,6 +22,7 @@ The repository has two folders:
 | `Scripts/ch06_Parameter_Estimation` | 6 – Parameter Estimation | Thermistor, thin-layer drying, Herschel–Bulkley; batch-reactor labs (data generation, fitting, Arrhenius, confidence intervals) |
 | `Scripts/ch07_Constrained_Optimization` | 7 – Constrained Optimization | Tableau simplex method; bakery product mix, least-cost burger, thermal process design |
 | `Scripts/ch08_Statistics_for_Quality_Control` | 8 – Statistics for Quality Control | Net weight of biscuit packs (tests, capability, OC curves); ovens (ANOVA, ANCOVA); HTST control chart |
+| `Scripts/ch09_Design_of_Experiments` | 9 – Design of Experiments | Cereal extrusion (2³ factorial with center points, ANOVA, curvature); sealing of snack bags (2⁶⁻² screening, half-normal plot, Lenth's method) |
 
 Further chapters will be added as the book is completed.
 The problems solved in the case histories are stated in Chapter 2 (the guiding example: catalytic
@@ -50,6 +51,7 @@ Run each script from its own folder: the scripts write their figures and data fi
 | `L7_Simplex_Tableau.m` (7) | Optimization | `linprog`, final check of the tableau results |
 | `Lab5_BatchFitting_LM_k1k2.m`, `Lab7_GlobalFit_4Params.m` (6) | Optimization | `lsqnonlin`, optional cross-check (skipped if the toolbox is missing) |
 | `Lab8_ConfidenceIntervals.m` (6) | Statistics and Machine Learning | `tinv` and `finv`, optional cross-check (skipped if the toolbox is missing) |
+| `Ex9_1_Extrusion_Factorial.m`, `Ex9_2_Sealing_Screening.m` (9) | Statistics and Machine Learning | `tinv`, `fcdf`, `norminv` for t, F and normal quantiles, required |
 
 ## Errata and questions
 
