@@ -25,6 +25,7 @@ The repository has two folders:
 | `Scripts/ch08_Statistics_for_Quality_Control` | 8 – Statistics for Quality Control | Net weight of biscuit packs (tests, capability, OC curves); ovens (ANOVA, ANCOVA); HTST control chart |
 | `Scripts/ch09_Design_of_Experiments` | 9 – Design of Experiments | Cereal extrusion (2³ factorial with center points, ANOVA, curvature); sealing of snack bags (2⁶⁻² screening, half-normal plot, Lenth's method) |
 | `Scripts/ch10_Response_Surface_Methodology` | 10 – Response Surface Methodology | Lycopene extraction (first-order model, steepest ascent); cereal extrusion (central composite design, second-order model, canonical analysis, desirability) |
+| `Scripts/ch11_Basics_of_Machine_Learning` | 11 – Basics of Machine Learning | Model selection on quasi-periodic data: polynomials vs truncated Fourier series, hyperparameter chosen by R², AICc and 5-fold cross-validation, final test set |
 
 Further chapters will be added as the book is completed.
 The problems solved in the case histories are stated in Chapter 2 (the guiding example: catalytic
@@ -55,6 +56,7 @@ Run each script from its own folder: the scripts write their figures and data fi
 | `Lab8_ConfidenceIntervals.m` (6) | Statistics and Machine Learning | `tinv` and `finv`, optional cross-check (skipped if the toolbox is missing) |
 | `Ex9_1_Extrusion_Factorial.m`, `Ex9_2_Sealing_Screening.m` (9) | Statistics and Machine Learning | `tinv`, `fcdf`, `norminv` for t, F and normal quantiles, required |
 | `Ex10_1_Lycopene_SteepestAscent.m`, `Ex10_2_Extrusion_CCD.m` (10) | Statistics and Machine Learning | `fcdf`, `tcdf`, `tinv` for F and t probabilities and quantiles, required |
+| `Example_11_8_model_selection.m` (11) | Statistics and Machine Learning | `cvpartition` for the 5-fold cross-validation, required |
 
 ## Errata and questions
 
