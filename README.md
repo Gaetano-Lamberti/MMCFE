@@ -13,7 +13,7 @@ The repository has two folders:
 
 - `Lectures/` – slides of the course lessons (PDF). Lesson *n* corresponds to Chapter *n* of the book.
   In the academic year 2026-27 Lessons 12 and 13 are replaced by the short lesson `L12-13_ML_for_Industry_ANN.pdf` (problem statements, artificial neural networks, hybrid-kinetics example).
-  `Lectures/media/` holds the videos shown in the lessons: `L10_rotatability_animation.mp4` (95 s, silent, English captions) compares rotatable and face-centered central composite designs through the scaled prediction variance.
+  `Lectures/media/` holds the videos shown in the lessons: `L10_rotatability_animation.mp4` (95 s, silent, English captions) compares rotatable and face-centered central composite designs through the scaled prediction variance. `L12-13_ann_training_animation.mp4` (83 s, silent) shows a network with one hidden layer learning a one-input function: data and network output, the blocks *v_j* tanh(*w_j z* + *b_j*) that build it, and the errors during training (Lesson 12-13, slide 10.4.13).
 - `Scripts/` – the scripts, one subfolder per chapter:
 
 | Folder | Book chapter | Scripts |
