@@ -12,6 +12,7 @@ The two versions of each script have the same structure and give the same result
 The repository has two folders:
 
 - `Lectures/` – slides of the course lessons (PDF). Lesson *n* corresponds to Chapter *n* of the book.
+  In the academic year 2026-27 Lessons 12 and 13 are replaced by the short lesson `L12-13_ML_for_Industry_ANN.pdf` (problem statements, artificial neural networks, hybrid-kinetics example).
   `Lectures/media/` holds the videos shown in the lessons: `L10_rotatability_animation.mp4` (95 s, silent, English captions) compares rotatable and face-centered central composite designs through the scaled prediction variance.
 - `Scripts/` – the scripts, one subfolder per chapter:
 
@@ -26,6 +27,7 @@ The repository has two folders:
 | `Scripts/ch09_Design_of_Experiments` | 9 – Design of Experiments | Cereal extrusion (2³ factorial with center points, ANOVA, curvature); sealing of snack bags (2⁶⁻² screening, half-normal plot, Lenth's method) |
 | `Scripts/ch10_Response_Surface_Methodology` | 10 – Response Surface Methodology | Lycopene extraction (first-order model, steepest ascent); cereal extrusion (central composite design, second-order model, canonical analysis, desirability) |
 | `Scripts/ch11_Basics_of_Machine_Learning` | 11 – Basics of Machine Learning | Model selection on quasi-periodic data: polynomials vs truncated Fourier series, hyperparameter chosen by R², AICc and 5-fold cross-validation, final test set |
+| `Scripts/ch12-13_ML_for_Industry_ANN` | 12–13 – ML for Industry: Artificial Neural Networks (short lesson) | Hybrid kinetics: white-box, grey-box (ANN correction trained through the ODE solver, weight decay, two-step ANN and random forest) and black-box (ANN) models judged against a known truth; data in `E13_1_kinetics.csv` |
 
 Further chapters will be added as the book is completed.
 The problems solved in the case histories are stated in Chapter 2 (the guiding example: catalytic
@@ -57,6 +59,7 @@ Run each script from its own folder: the scripts write their figures and data fi
 | `Ex9_1_Extrusion_Factorial.m`, `Ex9_2_Sealing_Screening.m` (9) | Statistics and Machine Learning | `tinv`, `fcdf`, `norminv` for t, F and normal quantiles, required |
 | `Ex10_1_Lycopene_SteepestAscent.m`, `Ex10_2_Extrusion_CCD.m` (10) | Statistics and Machine Learning | `fcdf`, `tcdf`, `tinv` for F and t probabilities and quantiles, required |
 | `Example_11_8_model_selection.m` (11) | Statistics and Machine Learning | `cvpartition` for the 5-fold cross-validation, required |
+| `L13_hybrid_kinetics.m` (12–13) | Statistics and Machine Learning | `TreeBagger` for the random forest (model GB-6), optional (skipped if the toolbox is missing) |
 
 ## Errata and questions
 
